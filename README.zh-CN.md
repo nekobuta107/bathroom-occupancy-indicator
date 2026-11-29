@@ -1,8 +1,10 @@
 # 卫生间占用提示系统
 
+**中文** / [English](README.md)
+
 合租卫生间的局域网占用提示项目。ESP32‑C3 读取 C4001 毫米波雷达，Raspberry Pi Pico 2 W 用网页和门口红绿灯显示有无人。网页按钮和脚踏都能请求重新读取雷达。
 
-[English README](README.md) · [中英 BOM 和接线](BOM.md)
+[中英 BOM 和接线](BOM.md)
 
 ## 系统怎么工作
 

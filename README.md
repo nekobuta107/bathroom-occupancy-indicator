@@ -1,8 +1,10 @@
 # Bathroom Occupancy Indicator
 
+[中文](README.zh-CN.md) / **English**
+
 A two-device MicroPython project for checking whether a shared bathroom is occupied. An ESP32-C3 reads a C4001 presence radar. A Raspberry Pi Pico 2 W shows the result on a local web page and a red/green indicator box. A foot switch requests a fresh reading.
 
-[中文说明](README.zh-CN.md) · [Bill of materials and wiring](BOM.md)
+[Bill of materials and wiring](BOM.md)
 
 ## How it works
 
